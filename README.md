@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Kiwi</h1>
-  <span>🥝 An extremely easy-to-understand script language</span>
+  <span>🥝 An extremely easy-to-understand scripting language</span>
 </div>
 
 <br />
@@ -13,7 +13,7 @@
 Kiwi is a script language that is extremely simple to learn and understand, created specifically for absolute beginners.
 All code written in it is perfectly clear, as it appears and executes line by line (one line equals one command).
 
-This language was created specifically for beginners people who know nothing about coding - which is something very much needed these days.
+This language was created specifically for beginners who know nothing about coding - which is something very much needed these days.
 
 <div align="center">
   <h3>How was it created?</h3>
